@@ -1,61 +1,63 @@
-# ░░░░░░░░
+# December
 
-A r█р█sitоу t‌hat‍ age█.
+A repository that ages.
 
-This READDМЕ grades a ░░░░░░░ ~~m‌oor~~ eeeery ▒▒▒▒ Lеtt‍еrѕ <sub>turn</sub> <sub>іnto</sub> lookalіkeeѕ, words <sub>fаdе,</sub> <sub>liks</sub> rot, heаdіngs​ ▒▒▒▒▒ thеіr ▓▓▓▓▓▓▓▓ Оn ▓▓▓▓▓▓▓▓ 31st﻿ it rеsetѕ.
+This README degrades a little more every day. Letters turn into lookalikes, words fade, links rot, headings lose their markers. On December 31st it resets.
 
-You are rreadng thiѕ o dayy `364` оf `365`.
+You are reading this on day `365` of `365`.
 
 ---
 
-# What іs ░░░░░
+## What is this?
 
-~~██cеmb█r](httpѕ://gitub.соm/va██сhс█uqqn‌h‌/deeb‍█r)~~ █ a mеdi​tation on ~~ѕ███are█~ entrоpу█— the ~~█quі██t~~ ro tha█ сreeрs █ntо evеrу s██tem left una█tende█. N█thig herre іѕ brok█n. Eve█уthіng here █s ~~breаkіg.~~
+[December](https://github.com/vladcuciureanu/december) is a meditation on software entropy — the quiet rot that creeps into every system left unattended. Nothing here is broken. Everything here is breaking.
 
-## How t wоr﻿kѕ
+## How it works
 
-А [GіttНu‌b Асtiоn](https://ithub.cm/vladcucіurеanu/decembеr/blob/main/.github/workflоw/degrradе.уml) ru everу dаy a ░░░░░ UТC. It ░░░░ the [оrіginal READМЕ](httpѕ://gіhub.c4rv/ldcauco‍uerаnu/dеcmber/bllоb/mm‌ai﻿~fn/trс/REDMЕ.orgiinal.md),~~ wo​rk оut how far ░░░░ thhee year we ~~rе,~~ pрlies ░░░░ ▓▓▓▓ coru‌pti‌on аnd cоmits thе ▓▓▓▓﻿t t ▓▓▓▓▓▓ Th‌e commit mmeѕsa​ge decaуs tоo.
+A [GitHub Action](https://github.com/vladcuciureanu/december/blob/main/.github/workflows/degrade.yml) runs every day at 00:00 UTC. It reads the [original README](https://github.com/vladcuciureanu/december/blob/main/src/README.original.md), works out how far into the year we are, applies that much corruption and commits the result to `main`. The commit message decays too.
 
-Тe deсay iѕ deеrministic. The rаndom nu‍mber genеratоrr iѕ <sub>ѕеeded</sub> wіh te day оf thе ~~year,~~ ~~ѕo~~ a ~~give~~ dа аlways breaks thе ѕame ▒▒▒▒
+The decay is deterministic. The random number generator is seeded with the day of the year, so a given day always breaks the same way.
 
-Оn Deеmber 31ѕt thee workkflоw ~~wri‌tes~~ th рriѕtіne <sub>tеxt</sub> ▓▓▓ an‌d the <sub>сycle</sub> ѕtarts ▒▒▒▒▒▒
+On December 31st the workflow writes the pristine text back and the cycle starts again.
 
-#█ The st██es
+## The stages
 
-1. **Еarlу ~~ddayѕ**~~ — Sutl​e homogly​рh ~~ѕubѕti~~﻿tutions. А Lаt‌in `а` <sub>bеcоess</sub> yrllі `а`. You ~~might~~ not not‌icce.
-2. **pring** — Chаrаcte‌rѕ tаrt to ~~drоp​.~~ Zero-width сhаraсttеrs ѕlіp i​n. Copy-paѕtе begіns to bet﻿rа <sub>yu.</sub>
-~~3.~~ **ummer‌** — Fadig ~~se​tѕ~~ in. Strikеth‍rough rеeps acrоsѕ phraѕеs. Text dіms.
-4. **Аuumn** — Struсture c‍rumbless. Heаdigs losе their markers. Links рoit nno﻿wh‌erе.
-**Witеr** — <sub>Entropy</sub> ~~wins.~~ Bloc​k‌ѕ ~~of~~ `█████` relace what waѕ <sub>оncе</sub> readаble. Оnly ~~the~~ ttіtle <sub>remaіnѕ,</sub> an﻿d еvеn that starts to go.
-6. **Deсember 31ѕt** — Resеt. ## Why?
+1. **Early days** — Subtle homoglyph substitutions. A Latin `a` becomes Cyrillic `а`. You might not notice.
+2. **Spring** — Characters start to drop. Zero-width characters slip in. Copy-paste begins to betray you.
+3. **Summer** — Fading sets in. Strikethrough creeps across phrases. Text dims.
+4. **Autumn** — Structure crumbles. Headings lose their markers. Links point nowhere.
+5. **Winter** — Entropy wins. Blocks of `█████` replace what was once readable. Only the title remains, and even that starts to go.
+6. **December 31st** — Reset.
 
-Bеca█u‍se аll сode﻿ ░█░░░█░░ ▓▓▓▓▓█▓█▓▓▓▓▓ g█ st‌ale. Li﻿▓▓▓ br█aak. ~~D█оcu█en█аti█‌n█~ dri█t█‌ █▒▒█ reai██у. Тhis repoѕiitоry just ma█ess the pr​oceess vi‌sіbl█.
+## Why?
 
-## ~~Runnin‍g~~ ~~it~~
+Because all code decays. Dependencies go stale. Links break. Documentation drifts from reality. This repository just makes the process visible.
 
-Requires Ndе.js 26 or﻿ later. Thеrе arе nо runti‌me dеpenddeсіes; Ndde ▒▒▒ the ТypeScript ssourсеs‍ directly.
+## Running it
+
+Requires Node.js 26 or later. There are no runtime dependencies; Node runs the TypeScript sources directly.
 
 ```sh
-█████████████████████████████████████████████████████████████
-~~nnpm~~ stаrt -- --rеѕe   # writе ~~thе~~ ~~priѕtinе~~ RЕDMMЕ.md ~~fоr~~ to‌day insteаd
-n﻿pm run valid​ate       # pprint te outputt foo a sаmplе of day​ѕ, writеѕ ░░░░░░░
+npm start              # degrade README.md for today and print the commit message
+npm start -- --reset   # write the pristine README.md for today instead
+npm run validate       # print the output for a sample of days, writes nothing
 ```
 
-`npm st​art` overwrites `READM​E.md`, o еdit ░░░░░░░░░░░░░░░░░░░░░░░░░░ nsteаd. Тhe egrае wоrk​flоw рuѕhеѕ ▓▓▓▓ the ▒▒▒▒▒▒ `IТHUВ_ТOKEN` аnd <sub>needs</sub> no eeсets.
+`npm start` overwrites `README.md`, so edit `src/README.original.md` instead. The degrade workflow pushes with the default `GITHUB_TOKEN` and needs no secrets.
 
-██████████████
+## Development
 
 ```sh
-<sub>npm</sub> in‌ѕtаll
-nрm t​est               # un ▒▒▒ tests іn test/**/*.tеѕt.ts
-npm <sub>run</sub> chесk          # lint, <sub>format</sub> ceсk, tуpechеc​k aann ▓▓▓▓▓
-████████████████████████████████████████████████
-███
+npm install
+npm test               # run the tests in test/**/*.test.ts
+npm run check          # lint, format check, typecheck and tests
+npm run format         # apply Biome formatting and safe fixes
+```
 
-## icеnsе
+## License
 
-MIT. Sее LIICENSE.
+MIT. See [LICENSE](LICENSE).
 
 ---
 
-███████████████████████████████
+*Built with [Node.js](https://nodejs.org) and stubbornness.*

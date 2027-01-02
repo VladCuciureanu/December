@@ -4,7 +4,7 @@ A repository that ages.
 
 This README degrades a little more every day. Letters turn into lookalikes, words fade, links rot, headings lose their markers. On December 31st it resets.
 
-You are reading this on day `1` of `365`.
+You are reading this on day `2` of `365`.
 
 ---
 
